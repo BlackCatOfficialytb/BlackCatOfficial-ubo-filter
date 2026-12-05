@@ -1,1 +1,17 @@
+[uBlock Origin]
+! Title: BlackCatOfficial's Blocking Trash Ads (Freebuff)
+! Description: Block Freebuff's affiliate and ads, that's it
+! Version: 1.7.7
+! Last modified: 2026-12-5
+! Expires: 7 days (frequent updates)
+! License: Apache 2.0 (permissive)
+! Homepage: https://github.com/BlackCatOfficialytb/BlackCatOfficial-ubo-filter
+
+! 1st party ads
 ||freebuff.com/api/ads^
+||freebuff.com/api/ads/first-party^
+||freebuff.com/api/ads/first-party/click^
+
+! 3rd party ads
+||freebuff.com/api/gravity/track^
+||freebuff.com/api/gravity^
