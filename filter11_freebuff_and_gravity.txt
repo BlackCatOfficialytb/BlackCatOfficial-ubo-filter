@@ -15,3 +15,7 @@
 ! 3rd party ads
 ||freebuff.com/api/gravity/track^$all
 ||freebuff.com/api/gravity^$all
+
+! gravity ads
+||api.trygravity.ai^$all
+||api.trygravity.ai/track/click^$all
