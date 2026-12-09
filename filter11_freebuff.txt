@@ -8,10 +8,10 @@
 ! Homepage: https://github.com/BlackCatOfficialytb/BlackCatOfficial-ubo-filter
 
 ! 1st party ads
-||freebuff.com/api/ads^
-||freebuff.com/api/ads/first-party^
-||freebuff.com/api/ads/first-party/click^
+||freebuff.com/api/ads^$all
+||freebuff.com/api/ads/first-party^$all
+||freebuff.com/api/ads/first-party/click^$all
 
 ! 3rd party ads
-||freebuff.com/api/gravity/track^
-||freebuff.com/api/gravity^
+||freebuff.com/api/gravity/track^$all
+||freebuff.com/api/gravity^$all
