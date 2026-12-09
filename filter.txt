@@ -2,7 +2,7 @@
 ! Title: BlackCatOfficial's Blocking Trash Ads (Made in VN for global websites)
 ! Description: Specialized ad-blocking filter made by a Vietnamese guy that blocks all ads missed by standard lists.
 ! Version: 1.7.6
-! Last modified: 2026-11-22
+! Last modified: 2026-12-9
 ! Expires: 7 days (frequent updates)
 ! License: Apache 2.0 (permissive)
 ! Homepage: https://github.com/BlackCatOfficialytb/BlackCatOfficial-ubo-filter
@@ -15,4 +15,4 @@
 !#include filter7_banner.txt
 !#include filter8_vn_adlink_ads_standard.txt
 !#include filter10_canuc80k.txt
-!#include filter11_freebuff.txt
+!#include filter11_freebuff_and_gravity.txt
