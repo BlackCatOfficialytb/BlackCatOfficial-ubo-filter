@@ -44,3 +44,7 @@ lua.tools##[href^="https://csgofast.com"]
 lua.tools##[href^="https://www.gamivo.com"]
 ! blocks KilgoreAI's adblock
 ||kilgoreai.xyz/chat/adblock.js$script
+! 9 thg 12, 2026 https://vietjack.com
+||vietjack.com/git/images/dehocki.jpg$image
+vietjack.com##.vjLayoutInner
+||khoahoc.vietjack.com/embed/de-thi-hot?classlevel=Lop-9$subdocument
